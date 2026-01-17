@@ -1,0 +1,4 @@
+F:/Proga/Programs_making_old/CPP/TEST_PROJECT_CMAKE/build/CMakeFiles/MAIN_EXE.dir
+F:/Proga/Programs_making_old/CPP/TEST_PROJECT_CMAKE/build/CMakeFiles/START_LIB.dir
+F:/Proga/Programs_making_old/CPP/TEST_PROJECT_CMAKE/build/CMakeFiles/edit_cache.dir
+F:/Proga/Programs_making_old/CPP/TEST_PROJECT_CMAKE/build/CMakeFiles/rebuild_cache.dir
